@@ -420,6 +420,6 @@ def listar_meus_pedidos(usuario: dict = Depends(get_usuario_atual)):
 ### Comparação das respostas
 
 1. No segundo prompt, o Gemini desenvolveu um código muito mais robusto, com rotas de autenticação e tratamento de erros mais elaborado. Por outro lado, para uma pessoa que está aprendendo, o código pode ser complexo demais, dificultando o aprendizado. Para atenuar isso, o Gemini opta por fazer comentários em meio ao código, explicando cada parte dele.
-2. Sim, o assitente foi fiel ao comando, visto que desenvolveu uma API funcional e com os requisitos citados.
+2. Sim, o assistente foi fiel ao comando, visto que desenvolveu uma API funcional e com os requisitos citados.
 3. Compreendi grande parte do código, apesar de nunca ter programado em python, no entanto, eu já possuia uma base em desenvolvimento backend com Java, então, imagino que para um iniciante, o código complexo demais.
 4. Logo abaixo dos códigos, o Gemini ensinou como rodá-los e vê-los funcionando. Como necessita de instalação de pacotes, optei por não testalos no momento. Então, apenas li o código e assumi que rodaria.
