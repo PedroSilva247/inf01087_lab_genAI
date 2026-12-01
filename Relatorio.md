@@ -1,8 +1,11 @@
 # inf01087_lab_genAI
 ## Parte 1
 Ferramenta utilizada (versão): Gemini (4 Hydrogen)
+
 Data de uso: 01/12/2026
+
 Versão Paga
+
 Link: <https://share.gemini.google/Lvh8MQn5Lj60>
 ## Parte 2
 ### Prompt simples
